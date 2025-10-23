@@ -1,0 +1,79 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+body {
+ 
+  font-family: Poppins;
+  font-weight: 400;
+  text-align: center;
+  text-transform: capitalize;
+  text-indent: 10px;
+  /* background: url(https://images.pexels.com/photos/31653082/pexels-photo-31653082.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center; */
+  background-color: aliceblue;
+
+p {
+  color: blue;
+  color: coral;
+  color: #000;
+  color: #ffffff;
+  color: rgba(0, 0, 0, 0.429);
+  opacity: 1;
+  color: hsl(hue, saturation, lightness);
+}
+h1 {
+  font-size: 40px;
+}
+
+.sporty {
+  border: 2px solid red;
+  width: 300px;
+  height: 130px;
+  margin: 20px auto;
+}
+
+#heading-2 {
+  color: brown;
+}
+
+.container .formal {
+  width: 300px;
+  border: 2px solid aliceblue;
+  margin: 20px auto;
+  padding: 10px;
+}
+
+#heading1,
+#heading2,
+#heading3 {
+  font-weight: 800;
+  font-family: "Times New Roman";
+  font-size: 24px;
+  color: blue;
+}
+
+ul.li{
+  font-size: 24px;
+}
+
+a{
+  color: red;
+}
+a:hover{
+  color:blue ;
+}
+a:active{
+  color: beige;
+}
+a:focus{
+  color: black;
+}
+
+.fa-facebook{
+  color: red;
+  font-size: 30px;
+  border: 2px solid black;
+  border-radius: 20px;
+}
+
